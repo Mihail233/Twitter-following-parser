@@ -104,13 +104,13 @@ export default class ReadProxyAndTokenFromFile {
 
     static checkProxyAndTokenList() {
       let twitterData = new ReadProxyAndTokenFromFile();
-      twitterData.fileEmpty('./proxy.txt');
-      twitterData.fileEmpty('./auth_token.txt');
-      twitterData.readProxyFromFile('./proxy.txt');
-      twitterData.readProxyFromFile('./auth_token.txt');
+      twitterData.fileEmpty('./resources/proxy.txt');
+      twitterData.fileEmpty('./resources/auth_token.txt');
+      twitterData.readProxyFromFile('./resources/proxy.txt');
+      twitterData.readProxyFromFile('./resources/auth_token.txt');
       let parametrs: Iparametrs[] = twitterData.createArrayWithProxyTokenCT0();
-      twitterData.truncateFail('./proxy.txt');
-      twitterData.truncateFail('./auth_token.txt');
+      twitterData.truncateFail('./resources/proxy.txt');
+      twitterData.truncateFail('./resources/auth_token.txt');
       return parametrs;
     }
 }
